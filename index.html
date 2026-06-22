@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix - Watch Movies & TV Shows</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+    <div class="loader-logo">NETFLIX</div>
+    <div class="loader-spinner"></div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-left">
+        <a href="#" class="nav-logo">NETFLIX</a>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">New & Popular</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+    </div>
+    <div class="nav-right">
+        <div class="search-wrapper">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" class="search-input" placeholder="QSearch" />
+        </div>
+        <i class="fas fa-bell"></i>
+        <div class="nav-avatar">👤</div>
+    </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+        <div class="hero-badge">
+            <span class="badge-icon">🔥</span> Trending Now
+        </div>
+        <h1 class="hero-title">Discover Your <br />Next Favorite <br /><span class="highlight">Show</span></h1>
+        <p class="hero-desc">
+            Unlimited movies, TV shows, and more. Watch anywhere. Cancel anytime.
+        </p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary">
+                <i class="fas fa-play"></i> Get Started
+            </button>
+            <button class="btn btn-secondary">
+                <i class="fas fa-info-circle"></i> Learn More
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TRENDING NOW ===== -->
+<section class="row-section">
+    <div class="row-header">
+        <h2>🔥 Trending Now</h2>
+        <div class="row-controls">
+            <button class="row-btn scroll-left" data-row="trendingRow"><i class="fas fa-chevron-left"></i></button>
+            <button class="row-btn scroll-right" data-row="trendingRow"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+    <div class="row-scroll" id="trendingRow"></div>
+</section>
+
+<!-- ===== POPULAR ON NETFLIX ===== -->
+<section class="row-section">
+    <div class="row-header">
+        <h2>⭐ Popular on Netflix</h2>
+        <div class="row-controls">
+            <button class="row-btn scroll-left" data-row="popularRow"><i class="fas fa-chevron-left"></i></button>
+            <button class="row-btn scroll-right" data-row="popularRow"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+    <div class="row-scroll" id="popularRow"></div>
+</section>
+
+<!-- ===== TOP RATED ===== -->
+<section class="row-section">
+    <div class="row-header">
+        <h2>🏆 Top Rated</h2>
+        <div class="row-controls">
+            <button class="row-btn scroll-left" data-row="topRatedRow"><i class="fas fa-chevron-left"></i></button>
+            <button class="row-btn scroll-right" data-row="topRatedRow"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+    <div class="row-scroll" id="topRatedRow"></div>
+</section>
+
+<!-- ===== NEW RELEASES ===== -->
+<section class="row-section">
+    <div class="row-header">
+        <h2>🆕 New Releases</h2>
+        <div class="row-controls">
+            <button class="row-btn scroll-left" data-row="newReleasesRow"><i class="fas fa-chevron-left"></i></button>
+            <button class="row-btn scroll-right" data-row="newReleasesRow"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+    <div class="row-scroll" id="newReleasesRow"></div>
+</section>
+
+<!-- ===== WATCH IT AGAIN ===== -->
+<section class="row-section">
+    <div class="row-header">
+        <h2>🔄 Watch It Again</h2>
+        <div class="row-controls">
+            <button class="row-btn scroll-left" data-row="watchAgainRow"><i class="fas fa-chevron-left"></i></button>
+            <button class="row-btn scroll-right" data-row="watchAgainRow"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+    <div class="row-scroll" id="watchAgainRow"></div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-social">
+            <i class="fab fa-facebook-square"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+            <i class="fab fa-tiktok"></i>
+        </div>
+        <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Help Centre</a>
+            <a href="#">Account</a>
+            <a href="#">Media Centre</a>
+            <a href="#">Investor Relations</a>
+            <a href="#">Jobs</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy</a>
+            <a href="#">Cookie Preferences</a>
+            <a href="#">Corporate Information</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Speed Test</a>
+            <a href="#">Legal Notices</a>
+            <a href="#">Only on Netflix</a>
+        </div>
+        <div class="footer-bottom">
+            <div class="service-code">Service Code</div>
+            <div class="footer-info">
+                <span class="temp"><i class="fas fa-thermometer-half"></i> 33°C</span>
+                <span class="weather"><i class="fas fa-cloud-rain"></i> Light rain</span>
+                <span class="lang"><i class="fas fa-globe"></i> ENG</span>
+                <span class="time"><i class="fas fa-clock"></i> 18:20</span>
+                <span class="date"><i class="fas fa-calendar"></i> 22-06-2026</span>
+            </div>
+            <div class="copy">&copy; 2026 Netflix Clone · Made with ❤️</div>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== MOVIE MODAL ===== -->
+<div class="modal" id="movieModal">
+    <div class="modal-content">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-body">
+            <div class="modal-poster" id="modalPoster"></div>
+            <div class="modal-info">
+                <h2 id="modalTitle">Movie Title</h2>
+                <div class="modal-meta">
+                    <span id="modalYear">2024</span>
+                    <span id="modalRating">⭐ 8.5</span>
+                    <span class="badge-hd">HD</span>
+                </div>
+                <p id="modalDesc">Movie description goes here...</p>
+                <div class="modal-buttons">
+                    <button class="btn btn-primary"><i class="fas fa-play"></i> Play</button>
+                    <button class="btn btn-secondary"><i class="fas fa-plus"></i> Add to List</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
