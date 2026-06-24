@@ -1,46 +1,278 @@
-// ===== ALL 40 MOVIES WITH IMAGE URLs =====
+// ===== ALL MOVIES WITH CORRECT PATHS =====
 const movieData = {
-    trending: [
-        { title: 'Stranger Things', year: '2022', rating: '8.7', img: 'https://image.tmdb.org/t/p/w500/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg', desc: 'When a young boy vanishes, a small town uncovers a mystery.' },
-        { title: 'Wednesday', year: '2022', rating: '8.5', img: 'https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg', desc: 'Wednesday Addams\' years at Nevermore Academy.' },
-        { title: 'The Witcher', year: '2023', rating: '8.2', img: 'https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg', desc: 'Geralt of Rivia, a mutated monster-hunter for hire.' },
-        { title: 'Money Heist', year: '2021', rating: '8.3', img: 'https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg', desc: 'The Professor plans the biggest heist in history.' },
-        { title: 'Squid Game', year: '2021', rating: '8.0', img: 'https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg', desc: 'Players compete in deadly children\'s games.' },
-        { title: 'The Crown', year: '2023', rating: '8.6', img: 'https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg', desc: 'The reign of Queen Elizabeth II.' },
+    // ===== 🔥 TELUGU BLOCKBUSTERS (8) =====
+    teluguBlockbusters: [
+        { 
+            title: 'Durandhar', 
+            year: '2024', 
+            rating: '8.2', 
+            img: 'assets/images/durandhar.jpg', 
+            desc: 'A high-octane action thriller about a fearless warrior who takes on an evil empire.' 
+        },
+        { 
+            title: 'RRR', 
+            year: '2022', 
+            rating: '8.8', 
+            img: 'assets/images/rrr.jpg', 
+            desc: 'A fearless revolutionary and an officer join forces to save their country from British colonial rule.' 
+        },
+        { 
+            title: 'Baahubali: The Beginning', 
+            year: '2015', 
+            rating: '8.3', 
+            img: 'assets/images/baahubali1.jpg', 
+            desc: 'A man with a mysterious past is raised in a remote kingdom and discovers his true destiny.' 
+        },
+        { 
+            title: 'Baahubali 2: The Conclusion', 
+            year: '2017', 
+            rating: '8.6', 
+            img: 'assets/images/baahubali2.jpg', 
+            desc: 'The battle for the kingdom of Mahishmati continues as Amarendra Baahubali\'s son takes revenge.' 
+        },
+        { 
+            title: 'Salaar', 
+            year: '2023', 
+            rating: '8.4', 
+            img: 'assets/images/salaar.jpg', 
+            desc: 'A gang leader from a dystopian city forms an alliance with his friend to save the city.' 
+        },
+        { 
+            title: 'Pushpa: The Rise', 
+            year: '2021', 
+            rating: '8.0', 
+            img: 'assets/images/pushpa.jpg', 
+            desc: 'A laborer rises through the ranks of a red sandalwood smuggling syndicate.' 
+        },
+        { 
+            title: 'Kalki 2898 AD', 
+            year: '2024', 
+            rating: '8.6', 
+            img: 'assets/images/kalki.jpg', 
+            desc: 'A modern-day avatar of Vishnu travels to the future to save humanity from destruction.' 
+        },
+        { 
+            title: 'Devara: Part 1', 
+            year: '2024', 
+            rating: '8.3', 
+            img: 'assets/images/devara.jpg', 
+            desc: 'A fearless leader takes on a powerful enemy to protect his people and their land.' 
+        }
     ],
+    // ===== ⭐ POPULAR TELUGU =====
     popular: [
-        { title: 'Extraction 2', year: '2023', rating: '7.5', img: 'https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg', desc: 'Tyler Rake is back for another extraction mission.' },
-        { title: 'The Gray Man', year: '2022', rating: '6.9', img: 'https://image.tmdb.org/t/p/w500/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg', desc: 'The CIA\'s top asset becomes a target.' },
-        { title: 'Red Notice', year: '2021', rating: '6.3', img: 'https://image.tmdb.org/t/p/w500/lAXONuqg41NwUMuzMiFvicDET9Y.jpg', desc: 'An FBI profiler pursues a wanted art thief.' },
-        { title: 'Don\'t Look Up', year: '2021', rating: '7.2', img: 'https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg', desc: 'Astronomers warn about a comet destroying Earth.' },
-        { title: 'The Kissing Booth', year: '2021', rating: '5.8', img: 'https://image.tmdb.org/t/p/w500/7Dktk2ST6aL8h9Oe5rpk903VLhx.jpg', desc: 'A high school love triangle.' },
-        { title: 'The Harder They Fall', year: '2021', rating: '6.9', img: 'https://image.tmdb.org/t/p/w500/su9WzL7lwUZPhjH6eZByAYFx2US.jpg', desc: 'An outlaw reunites his gang for revenge.' },
+        { 
+            title: 'Hi Nanna', 
+            year: '2023', 
+            rating: '8.2', 
+            img: 'assets/images/hinanna.jpg', 
+            desc: 'A single father, his daughter, and a woman who enters their lives - a heartwarming story.' 
+        },
+        { 
+            title: 'Lucky Baskhar', 
+            year: '2024', 
+            rating: '8.1', 
+            img: 'assets/images/luckybaskhar.jpg', 
+            desc: 'A middle-class banker finds himself in a situation that changes his life forever.' 
+        },
+        { 
+            title: 'Sita Ramam', 
+            year: '2022', 
+            rating: '8.5', 
+            img: 'assets/images/sitaramam.jpg', 
+            desc: 'An orphan soldier receives letters from a woman he doesn\'t know, leading to a beautiful love story.' 
+        },
+        { 
+            title: 'Jersey', 
+            year: '2019', 
+            rating: '8.6', 
+            img: 'assets/images/jersey.jpg', 
+            desc: 'A failed cricketer decides to make a comeback at the age of 36 to fulfill his son\'s wish.' 
+        },
+        { 
+            title: 'Mahanati', 
+            year: '2018', 
+            rating: '8.8', 
+            img: 'assets/images/mahanati.jpg', 
+            desc: 'The biopic of legendary actress Savitri, showcasing her rise to fame and personal struggles.' 
+        },
+        { 
+            title: 'Eega', 
+            year: '2012', 
+            rating: '8.7', 
+            img: 'assets/images/eega.jpg', 
+            desc: 'A murdered man is reincarnated as a fly and seeks revenge against his killer who is targeting his lover.' 
+        },
+        { 
+            title: 'Rangasthalam', 
+            year: '2018', 
+            rating: '8.4', 
+            img: 'assets/images/rangasthalam.jpg', 
+            desc: 'A hearing-impaired man returns to his village and gets caught up in a power struggle.' 
+        },
+        { 
+            title: 'Ala Vaikunthapurramuloo', 
+            year: '2020', 
+            rating: '7.8', 
+            img: 'assets/images/alavaikunthapurramuloo.jpg', 
+            desc: 'A successful businessman discovers shocking truths about his past and his identity.' 
+        }
     ],
+    // ===== 🏆 TOP RATED TELUGU =====
     topRated: [
-        { title: 'Breaking Bad', year: '2013', rating: '9.5', img: 'https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg', desc: 'A teacher turns to manufacturing meth.' },
-        { title: 'The Dark Knight', year: '2008', rating: '9.0', img: 'https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg', desc: 'Batman faces the Joker.' },
-        { title: 'Inception', year: '2010', rating: '8.8', img: 'https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg', desc: 'A thief steals secrets through dreams.' },
-        { title: 'The Godfather', year: '1972', rating: '9.2', img: 'https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg', desc: 'The aging patriarch of a crime dynasty.' },
-        { title: 'The Shawshank Redemption', year: '1994', rating: '9.3', img: 'https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg', desc: 'Two imprisoned men find redemption.' },
-        { title: 'Fight Club', year: '1999', rating: '8.8', img: 'https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg', desc: 'An underground fight club evolves.' },
-        { title: 'Interstellar', year: '2014', rating: '8.6', img: 'https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg', desc: 'Explorers travel through a wormhole.' }
+        { 
+            title: 'Hanu-Man', 
+            year: '2024', 
+            rating: '8.1', 
+            img: 'assets/images/hanuman.jpg', 
+            desc: 'A young man from a village discovers he has the powers of Lord Hanuman.' 
+        },
+        { 
+            title: 'Agent Sai Srinivasa Athreya', 
+            year: '2019', 
+            rating: '8.5', 
+            img: 'assets/images/agentsai.jpg', 
+            desc: 'A detective with a unique style investigates a series of mysterious deaths in his city.' 
+        },
+        { 
+            title: 'C/o Kancharapalem', 
+            year: '2018', 
+            rating: '8.7', 
+            img: 'assets/images/kancharapalem.jpg', 
+            desc: 'The lives of four people in a small town are intertwined through love, loss, and redemption.' 
+        },
+        { 
+            title: 'Mathu Vadalara', 
+            year: '2019', 
+            rating: '8.3', 
+            img: 'assets/images/mathuvadalara.jpg', 
+            desc: 'A salesman gets caught in a web of crime and comedy after a night of misadventures.' 
+        },
+        { 
+            title: 'Brochevarevarura', 
+            year: '2019', 
+            rating: '8.4', 
+            img: 'assets/images/brochevarevarura.jpg', 
+            desc: 'Three friends plan a heist to solve their financial problems but things go hilariously wrong.' 
+        },
+        { 
+            title: 'Pelli Choopulu', 
+            year: '2016', 
+            rating: '8.6', 
+            img: 'assets/images/pellichoopulu.jpg', 
+            desc: 'Two strangers with different dreams meet and inspire each other to chase their goals.' 
+        },
+        { 
+            title: '35 Chinna Katha Kaadu', 
+            year: '2024', 
+            rating: '8.2', 
+            img: 'assets/images/35chinnakatha.jpg', 
+            desc: 'A heartwarming story about a young boy\'s dreams and his journey to achieve them.' 
+        }
     ],
+    // ===== 🆕 NEW RELEASES (Hindi + Telugu) =====
     newReleases: [
-        { title: 'Dune: Part Two', year: '2024', rating: '8.5', img: 'https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg', desc: 'Paul Atreides continues his journey.' },
-        { title: 'Oppenheimer', year: '2023', rating: '8.4', img: 'https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg', desc: 'The story of the atomic bomb.' },
-        { title: 'The Harder They Fall', year: '2021', rating: '6.9', img: 'https://image.tmdb.org/t/p/w500/su9WzL7lwUZPhjH6eZByAYFx2US.jpg', desc: 'An outlaw reunites his gang for revenge.' },
-        { title: 'Money Heist', year: '2021', rating: '8.3', img: 'https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg', desc: 'The Professor plans the biggest heist in history.' },
-        { title: 'Barbie', year: '2023', rating: '7.2', img: 'https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg', desc: 'Barbie and Ken travel to the real world.' },
-        { title: 'Killers of the Flower Moon', year: '2023', rating: '7.8', img: 'https://image.tmdb.org/t/p/w500/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg', desc: 'The Osage people are murdered in Oklahoma.' },
-        { title: 'American Fiction', year: '2023', rating: '7.5', img: 'https://m.media-amazon.com/images/M/MV5BZDNjMGYzMzUtZDE2Ni00N2I3LWFmMjQtNjNhMzhiZWY0N2YxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg', desc: 'A novelist pens a satirical book.' }
+        { 
+            title: 'Stree 2', 
+            year: '2024', 
+            rating: '8.1', 
+            img: 'assets/images/stree2.jpg', 
+            desc: 'The sequel to the horror-comedy Stree, featuring more laughs and scares.' 
+        },
+        { 
+            title: 'Chhaava', 
+            year: '2024', 
+            rating: '8.3', 
+            img: 'assets/images/chhaava.jpg', 
+            desc: 'A historical drama based on the life of the Maratha warrior king Chhatrapati Sambhaji Maharaj.' 
+        },
+        { 
+            title: 'Bhool Bhulaiyaa 3', 
+            year: '2024', 
+            rating: '7.8', 
+            img: 'assets/images/bhoolbhulaiyaa3.jpg', 
+            desc: 'The third installment of the horror-comedy franchise, with new mysteries and laughs.' 
+        },
+        { 
+            title: 'Singham Again', 
+            year: '2024', 
+            rating: '7.9', 
+            img: 'assets/images/singhamagain.jpg', 
+            desc: 'The latest installment in the Singham franchise, with more action and drama.' 
+        },
+        { 
+            title: 'Committee Kurrollu', 
+            year: '2024', 
+            rating: '7.5', 
+            img: 'assets/images/committeekurrollu.jpg', 
+            desc: 'A group of friends navigate through college life, love, and friendships.' 
+        },
+        { 
+            title: '35 Chinna Katha Kaadu', 
+            year: '2024', 
+            rating: '8.2', 
+            img: 'assets/images/35chinnakatha.jpg', 
+            desc: 'A heartwarming story about a young boy\'s dreams and his journey to achieve them.' 
+        },
+        { 
+            title: 'KA', 
+            year: '2024', 
+            rating: '7.9', 
+            img: 'assets/images/ka.jpg', 
+            desc: 'A thrilling drama about a mysterious character and his journey through the dark underworld.' 
+        }
     ],
+    // ===== 🔄 WATCH IT AGAIN (Telugu + Hindi) =====
     watchAgain: [
-        { title: 'The Irishman', year: '2019', rating: '7.9', img: 'https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg', desc: 'An aging hitman recalls his past.' },
-        { title: 'Marriage Story', year: '2019', rating: '7.9', img: 'https://image.tmdb.org/t/p/w500/pZekG6xabTmZxjmYw10wN84Hp8d.jpg', desc: 'A couple navigates the divorce process.' },
-        { title: 'The Trial of the Chicago 7', year: '2020', rating: '7.8', img: 'https://image.tmdb.org/t/p/w500/ahf5cVdooMAlDRiJOZQNuLqa1Is.jpg', desc: 'Seven people on trial for conspiracy.' },
-        { title: 'Squid Game', year: '2021', rating: '8.0', img: 'https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg', desc: 'Players compete in deadly children\'s games.' },
-        { title: 'The Power of the Dog', year: '2021', rating: '6.9', img: 'https://image.tmdb.org/t/p/w500/kEy48iCzGnp0ao1cZbNeWR6yIhC.jpg', desc: 'A rancher torments his brother\'s wife.' },
-        { title: 'Tick, Tick... Boom!', year: '2021', rating: '7.5', img: 'https://image.tmdb.org/t/p/w500/DPmfcuR8fh8ROYXgdjrAjSGA0o.jpg', desc: 'A composer faces the pressure of success.' },
+        { 
+            title: 'Yem Maya Chesave', 
+            year: '2010', 
+            rating: '7.6', 
+            img: 'assets/images/yemmaya.jpg', 
+            desc: 'A beautiful love story about two strangers who meet and fall in love, facing challenges along the way.' 
+        },
+        { 
+            title: 'Varudu Kaavalenu', 
+            year: '2020', 
+            rating: '7.2', 
+            img: 'assets/images/varudukaavalenu.jpg', 
+            desc: 'A light-hearted romantic comedy about a woman who wants to get married and the complications that follow.' 
+        },
+        { 
+            title: 'Jaya Janaki Nayaka', 
+            year: '2017', 
+            rating: '7.0', 
+            img: 'assets/images/jayajanakinayaka.jpg', 
+            desc: 'An action-packed love story about a man who goes to great lengths to protect the woman he loves.' 
+        },
+        { 
+            title: 'Rarandoi Veduka Chuddam', 
+            year: '2017', 
+            rating: '7.1', 
+            img: 'assets/images/rarandoivedukachuddam.jpg', 
+            desc: 'A romantic entertainer about two people from different backgrounds who fall in love against all odds.' 
+        },
+        { 
+            title: 'Drishyam 2', 
+            year: '2022', 
+            rating: '8.1', 
+            img: 'assets/images/drishyam2.jpg', 
+            desc: 'A gripping thriller about a man who goes to any lengths to protect his family.' 
+        },
+        { 
+            title: 'Shershaah', 
+            year: '2021', 
+            rating: '8.3', 
+            img: 'assets/images/shershaah.jpg', 
+            desc: 'The inspiring true story of Captain Vikram Batra, a Kargil War hero.' 
+        },
+        { 
+            title: 'Bajrangi Bhaijaan', 
+            year: '2015', 
+            rating: '8.0', 
+            img: 'assets/images/bajrangibhaijaan.jpg', 
+            desc: 'A man embarks on a journey to reunite a mute girl from Pakistan with her family.' 
+        }
     ]
 };
 
@@ -55,6 +287,19 @@ function createMovieCard(movie) {
     
     const fallbackImg = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='124' viewBox='0 0 200 124'%3E%3Crect width='200' height='124' fill='${bgColor.replace('#', '%23')}'/%3E%3Ctext x='50%25' y='50%25' font-family='Inter' font-size='14' fill='white' text-anchor='middle' dy='.3em' font-weight='bold'%3E${movie.title.substring(0, 15)}%3C/text%3E%3C/svg%3E`;
     
+    let symbol = '';
+    if (movieData.teluguBlockbusters.some(m => m.title === movie.title)) {
+        symbol = '🔥';
+    } else if (movieData.popular.some(m => m.title === movie.title)) {
+        symbol = '⭐';
+    } else if (movieData.topRated.some(m => m.title === movie.title)) {
+        symbol = '🏆';
+    } else if (movieData.newReleases.some(m => m.title === movie.title)) {
+        symbol = '🆕';
+    } else if (movieData.watchAgain.some(m => m.title === movie.title)) {
+        symbol = '🔄';
+    }
+    
     card.innerHTML = `
         <img src="${movie.img}" alt="${movie.title}" loading="lazy" onerror="this.src='${fallbackImg}'" />
         <div class="card-overlay">
@@ -67,7 +312,7 @@ function createMovieCard(movie) {
             </button>
         </div>
         <div class="movie-info">
-            <h4>${movie.title}</h4>
+            <h4><span style="margin-right:6px;">${symbol}</span>${movie.title}</h4>
             <div class="movie-meta">
                 <span>${movie.year}</span>
                 <span><i class="fas fa-star"></i> ${movie.rating}</span>
@@ -160,21 +405,131 @@ document.addEventListener('keydown', function(e) {
 
 // ===== SEARCH =====
 const searchInput = document.querySelector('.search-input');
-searchInput.addEventListener('keyup', function(e) {
+
+searchInput.addEventListener('input', function(e) {
     const query = this.value.toLowerCase().trim();
-    if (e.key === 'Enter' && query) {
-        const allMovies = [
-            ...movieData.trending,
-            ...movieData.popular,
-            ...movieData.topRated,
-            ...movieData.newReleases,
-            ...movieData.watchAgain
-        ];
-        const results = allMovies.filter(m => m.title.toLowerCase().includes(query));
-        if (results.length > 0) {
-            alert(`Found ${results.length} results for "${query}":\n${results.map(m => m.title).join('\n')}`);
-        } else {
-            alert(`No results found for "${query}"`);
+    const searchResultsContainer = document.getElementById('searchResults');
+    
+    if (query.length === 0) {
+        if (searchResultsContainer) {
+            searchResultsContainer.remove();
+        }
+        return;
+    }
+    
+    const allMovies = [
+        ...movieData.teluguBlockbusters,
+        ...movieData.popular,
+        ...movieData.topRated,
+        ...movieData.newReleases,
+        ...movieData.watchAgain
+    ];
+    
+    const results = allMovies.filter(m => 
+        m.title.toLowerCase().includes(query) ||
+        m.year.includes(query) ||
+        m.rating.toString().includes(query)
+    );
+    
+    const oldContainer = document.getElementById('searchResults');
+    if (oldContainer) {
+        oldContainer.remove();
+    }
+    
+    if (results.length === 0) return;
+    
+    const container = document.createElement('div');
+    container.id = 'searchResults';
+    container.style.cssText = `
+        position: absolute;
+        top: 50px;
+        right: 0;
+        background: #141414;
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 8px;
+        padding: 10px;
+        min-width: 300px;
+        max-height: 400px;
+        overflow-y: auto;
+        z-index: 1001;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+    `;
+    
+    results.slice(0, 10).forEach(movie => {
+        const item = document.createElement('div');
+        item.style.cssText = `
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        `;
+        item.onmouseover = () => item.style.background = 'rgba(255,255,255,0.1)';
+        item.onmouseout = () => item.style.background = 'transparent';
+        item.onclick = () => {
+            openModal(movie.title, movie.year, movie.rating, movie.img, movie.desc);
+            container.remove();
+            searchInput.value = '';
+        };
+        
+        item.innerHTML = `
+            <img src="${movie.img}" alt="${movie.title}" style="width:40px;height:60px;object-fit:cover;border-radius:4px;" />
+            <div>
+                <div style="font-weight:600;font-size:0.9rem;">${movie.title}</div>
+                <div style="font-size:0.75rem;color:#b3b3b3;">${movie.year} ★ ${movie.rating}</div>
+            </div>
+        `;
+        container.appendChild(item);
+    });
+    
+    if (results.length > 10) {
+        const viewAll = document.createElement('div');
+        viewAll.style.cssText = `
+            padding: 10px;
+            text-align: center;
+            color: #b3b3b3;
+            font-size: 0.85rem;
+            cursor: pointer;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 5px;
+        `;
+        viewAll.textContent = `View all ${results.length} results`;
+        viewAll.onclick = () => {
+            alert(`Found ${results.length} results:\n${results.map(m => m.title).join('\n')}`);
+            container.remove();
+        };
+        container.appendChild(viewAll);
+    }
+    
+    const searchWrapper = document.querySelector('.search-wrapper');
+    searchWrapper.style.position = 'relative';
+    searchWrapper.appendChild(container);
+});
+
+searchInput.addEventListener('keyup', function(e) {
+    if (e.key === 'Enter') {
+        const query = this.value.toLowerCase().trim();
+        if (query.length > 0) {
+            const allMovies = [
+                ...movieData.teluguBlockbusters,
+                ...movieData.popular,
+                ...movieData.topRated,
+                ...movieData.newReleases,
+                ...movieData.watchAgain
+            ];
+            const results = allMovies.filter(m => 
+                m.title.toLowerCase().includes(query) ||
+                m.year.includes(query) ||
+                m.rating.toString().includes(query)
+            );
+            
+            if (results.length > 0) {
+                alert(`🔍 Found ${results.length} results for "${query}":\n\n${results.map((m, i) => `${i+1}. ${m.title} (${m.year}) ★ ${m.rating}`).join('\n')}`);
+            } else {
+                alert(`❌ No results found for "${query}"`);
+            }
         }
     }
 });
@@ -195,7 +550,7 @@ document.addEventListener('keydown', function(e) {
 // ===== INIT =====
 document.addEventListener('DOMContentLoaded', () => {
     Object.entries({
-        trendingRow: movieData.trending,
+        teluguBlockbustersRow: movieData.teluguBlockbusters,
         popularRow: movieData.popular,
         topRatedRow: movieData.topRated,
         newReleasesRow: movieData.newReleases,
@@ -203,5 +558,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }).forEach(([id, movies]) => populateRow(id, movies));
     
     console.log('🎬 Netflix Clone Loaded Successfully!');
-    console.log('📺 40 movies loaded with posters!');
+    console.log('📺 Telugu Blockbusters + Popular Telugu + Top Rated Telugu + New Releases (Hindi+Telugu) + Watch It Again loaded!');
+    console.log('🔍 Search functionality enabled with symbols!');
 });

@@ -1,1 +1,1 @@
-A responsive Netflix-inspired homepage built using HTML, CSS, and JavaScript. The project recreates the modern Netflix user interface with a hero banner, navigation bar, movie/show sections, and interactive design elements, providing a realistic streaming platform experience. Inspired by Netflix's content discovery and browsing layout.
+Disclaimer: This project is created for educational and portfolio purposes only. It is not affiliated with, endorsed by, or connected to Netflix. All trademarks belong to their respective owners.

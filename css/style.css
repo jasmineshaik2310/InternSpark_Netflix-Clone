@@ -472,11 +472,11 @@ body {
     border-radius: 10px;
 }
 
-/* ===== MOVIE CARD - 5 VISIBLE ===== */
+/* ===== MOVIE CARD - 4 VISIBLE ===== */
 .movie-card {
-    flex: 0 0 255px;
-    min-width: 255px;
-    max-width: 255px;
+    flex: 0 0 310px;
+    min-width: 310px;
+    max-width: 310px;
     border-radius: var(--radius);
     overflow: hidden;
     transition: var(--transition-bounce);
@@ -494,7 +494,7 @@ body {
 
 .movie-card img {
     width: 100%;
-    height: 143px;
+    height: 174px;
     object-fit: cover;
     display: block;
     background: var(--bg-dark);
@@ -567,59 +567,59 @@ body {
     background: var(--text-white);
 }
 
-/* ===== CARD SIZE RESPONSIVE ===== */
+/* ===== CARD SIZE RESPONSIVE - 4 VISIBLE ===== */
 @media (min-width: 1400px) {
     .movie-card {
-        flex: 0 0 255px;
-        min-width: 255px;
-        max-width: 255px;
+        flex: 0 0 310px;
+        min-width: 310px;
+        max-width: 310px;
     }
     .movie-card img {
-        height: 143px;
+        height: 174px;
     }
 }
 
 @media (max-width: 1200px) {
     .movie-card {
-        flex: 0 0 220px;
-        min-width: 220px;
-        max-width: 220px;
+        flex: 0 0 270px;
+        min-width: 270px;
+        max-width: 270px;
     }
     .movie-card img {
-        height: 124px;
+        height: 152px;
     }
 }
 
 @media (max-width: 992px) {
     .movie-card {
-        flex: 0 0 190px;
-        min-width: 190px;
-        max-width: 190px;
+        flex: 0 0 230px;
+        min-width: 230px;
+        max-width: 230px;
     }
     .movie-card img {
-        height: 107px;
+        height: 129px;
     }
 }
 
 @media (max-width: 768px) {
     .movie-card {
-        flex: 0 0 160px;
-        min-width: 160px;
-        max-width: 160px;
+        flex: 0 0 180px;
+        min-width: 180px;
+        max-width: 180px;
     }
     .movie-card img {
-        height: 90px;
+        height: 101px;
     }
 }
 
 @media (max-width: 480px) {
     .movie-card {
-        flex: 0 0 140px;
-        min-width: 140px;
-        max-width: 140px;
+        flex: 0 0 150px;
+        min-width: 150px;
+        max-width: 150px;
     }
     .movie-card img {
-        height: 78px;
+        height: 84px;
     }
 }
 
